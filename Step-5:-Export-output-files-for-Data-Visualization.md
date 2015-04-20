@@ -1,0 +1,3 @@
+For visualising the output to make more sense, we used Microsoft Power Query add-in for Microsoft Excel. For this, we simply import the data from Azure HDInsight by feeding the credentials of Azure blob storage. By importing, we can see the output file in table format or we can arrange the columns manually. After this, the next step is creating chart using Power View and selecting Map option (we could choose other visualization options such as bar chart, column) for data visualisation.
+
+**Rationale.** We selected Microsoft Excel for data visualization because we have no experience with any BI tool. So, choice of using Excel makes more sense as we’re quite familiar with this windows application.
